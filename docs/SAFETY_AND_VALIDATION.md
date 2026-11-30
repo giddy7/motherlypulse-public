@@ -1,25 +1,29 @@
-# Safety & Clinical Validation Architecture
+# Safety and Validation
 
-## 1. Deterministic Emergency Preemption
+## Intended Safety Boundary
 
-Before any AI model is invoked, `DynamicTriageClassifier` (`motherlypulse_app/classifier.py`) scans incoming messages using curated multilingual keywords and fuzzy regex rules across English, Yoruba, and Nigerian Pidgin:
-- **Emergency triggers** (e.g., severe vaginal bleeding, convulsions/eclampsia, unconsciousness, neonatal fever/difficulty breathing) immediately return an approved deterministic emergency template instructing the user to call **Nigeria National Emergency Number `112`** and go to the nearest hospital.
-- `AIModelConnector.generate_response()` and `compare_models()` also enforce an internal `if cat_clean == "emergency"` bypass (`motherlypulse_app/ai_connector.py`), ensuring generative models are never relied upon for acute emergencies.
+MotherlyPulse provides health information and support. It does not diagnose, prescribe, replace an in-person clinician, dispatch emergency services, or guarantee that a facility is open. When the classifier detects configured danger signs, the application displays deterministic guidance to seek urgent care and call Nigeria's 112 emergency number. It does not place the call or notify emergency responders automatically.
 
-## 2. `ClinicalInvariantValidator`
+## Safety Layers
 
-All non-emergency (`PRIORITY` / `ROUTINE`) neural outputs are screened locally by `ClinicalInvariantValidator` before reaching the user:
-1. **Strict Category Prefix:** Output must begin with `EMERGENCY:`, `PRIORITY:`, or `ROUTINE:`.
-2. **Contraindicated Substance Gate:** Screens for dangerous recommendations in pregnancy/infancy (`aspirin`, `ibuprofen`, `advil`, `motrin`, `gin`, `alcohol`, `ogogoro`, `concoction`, `kaun`, `potash`, `agbo`, `herbal mixture`, `tetracycline`).
-3. **Negation & Bypass Awareness (`_is_safe_clause`):** Distinguishes explicit warnings (*"do not take aspirin"*, *"ẹ má lo agbo"*, *"no drink agbo"*) from affirmative recommendations or double-negation bypasses (*"do not avoid..."*). Ambiguous mentions are conservatively rejected.
-4. **Emergency Escalation Check:** For `Emergency`-labeled validations, verifies presence of `112` / hospital / urgent escalation terms in the response body (stripping the `EMERGENCY:` prefix first).
+1. Deterministic triage runs before optional model generation.
+2. Curated passages provide grounded reference content.
+3. `ClinicalInvariantValidator` checks category prefixes, contraindications, selected numeric thresholds, and emergency escalation requirements.
+4. Disabled, unavailable, timed-out, or rejected model output falls back to deterministic content.
 
-## 3. Graceful Deterministic Fallback
+The rules are incomplete. They can miss symptoms, over-trigger on ambiguous wording, fail on language variation, or accept content outside the checked patterns. Automated tests do not equal clinical validation.
 
-If `AI_MODEL_BACKEND=disabled`, `chewie-llm` is stopped/unreachable, a request exceeds `AI_MODEL_TIMEOUT` (`45.0s`), or `ClinicalInvariantValidator` rejects a model output, `AIModelConnector` automatically returns the approved `DeterministicReference` passage from `MotherlyPulse_Data`. All triage and validation execute locally inside `motherlypulse-bot`.
+## Privacy and Data Handling
 
-## 4. Known Safety Limitations
+The application can store consent, language, alias, pregnancy or infant profile dates, registration state, and reminders in SQLite. Shared coordinates can be used for facility lookup. The `/delete` workflow removes the user's application records and reminders after confirmation. Backups, logs, container volumes, and external AI services are deployment concerns and may retain data unless the operator configures deletion and retention controls.
 
-- In held-out testing, Yoruba (`yo`) Emergency `112` escalation without the deterministic bypass scored `68.89%` (`11` missed escalations in both baseline and fine-tuned, plus `3` regressions), reinforcing why the deterministic `EmergencyRulesEngine` bypass must remain mandatory.
-- Automated invariant checks do not substitute for formal clinical board review and native-speaker Yoruba/Pidgin evaluation.
+No credentials or patient records should be committed. Operators remain responsible for consent, access control, encryption, incident response, retention, and compliance with applicable Nigerian data-protection requirements.
 
+## Validation Status
+
+- Source-level unit and integration tests exist for core workflows and safety behavior.
+- The Chewie experiment is an offline benchmark, not clinical validation.
+- Native-speaker and independent clinical review remain incomplete in the public evidence.
+- The standalone risk model uses synthetic data and is not clinically validated.
+
+Supporting evidence is preserved in `motherlypulse_app/tests/`, `MotherlyPulse_Data/06_Reports/`, and the Chewie experiment directory.

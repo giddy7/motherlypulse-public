@@ -191,12 +191,12 @@ The following six findings were uncovered during the independent acceptance audi
 
 The following six comprehensive audit reports have been authored in the project repository:
 
-1. **[`PHASE_1_5_ACCEPTANCE_AUDIT.md`](MotherlyPulse_Data/06_Reports/PHASE_1_5_ACCEPTANCE_AUDIT.md)**: Master acceptance audit report and verdict (this document).
-2. **[`CLINICAL_CORE_PRESERVATION_AUDIT.md`](MotherlyPulse_Data/06_Reports/CLINICAL_CORE_PRESERVATION_AUDIT.md)**: Investigation of 60% recall threshold, short sentence bypass, and mandatory vs. optional element tiers.
-3. **[`MEDICATION_SAFETY_STRESS_TEST.md`](MotherlyPulse_Data/06_Reports/MEDICATION_SAFETY_STRESS_TEST.md)**: Pharmacological stress test covering polarity inversions, dosage mutations, and unlisted drugs.
-4. **[`END_TO_END_PIPELINE_AUDIT.md`](MotherlyPulse_Data/06_Reports/END_TO_END_PIPELINE_AUDIT.md)**: Pipeline trace from HTTP/CLI entry points to final response, identifying server language parameter omission.
-5. **[`MULTILINGUAL_ACCEPTANCE_AUDIT.md`](MotherlyPulse_Data/06_Reports/MULTILINGUAL_ACCEPTANCE_AUDIT.md)**: Verification of linguistic isolation, diacritic normalization, domain gating, and unsupported language handling.
-6. **[`INDEPENDENT_BENCHMARK_RESULTS.md`](MotherlyPulse_Data/06_Reports/INDEPENDENT_BENCHMARK_RESULTS.md)**: Reproducible benchmark results across 1,000 transactions comparing standalone and end-to-end CPU latencies.
+1. **[`PHASE_1_5_ACCEPTANCE_AUDIT.md`](PHASE_1_5_ACCEPTANCE_AUDIT.md)**: Master acceptance audit report and verdict (this document).
+2. **[`CLINICAL_CORE_PRESERVATION_AUDIT.md`](CLINICAL_CORE_PRESERVATION_AUDIT.md)**: Investigation of clinical element preservation and bypass behavior.
+3. **[`MEDICATION_SAFETY_STRESS_TEST.md`](MEDICATION_SAFETY_STRESS_TEST.md)**: Pharmacological stress test covering polarity inversions, dosage mutations, and unlisted drugs.
+4. **[`END_TO_END_PIPELINE_AUDIT.md`](END_TO_END_PIPELINE_AUDIT.md)**: Pipeline trace from HTTP and CLI entry points to final response.
+5. **[`MULTILINGUAL_ACCEPTANCE_AUDIT.md`](MULTILINGUAL_ACCEPTANCE_AUDIT.md)**: Verification of linguistic isolation, diacritic normalization, domain gating, and unsupported language handling.
+6. **[`INDEPENDENT_BENCHMARK_RESULTS.md`](INDEPENDENT_BENCHMARK_RESULTS.md)**: Preserved benchmark results across standalone and end-to-end CPU measurements.
 
 ---
 

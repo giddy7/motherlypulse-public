@@ -3,7 +3,7 @@
 
 **Audit Date:** November 4, 2026  
 **Auditor:** Senior Machine Learning Infrastructure Engineer  
-**Benchmark Script:** [`MotherlyPulse_Data/06_Reports/scratch/reproduce_benchmarks.py`](MotherlyPulse_Data/06_Reports/scratch/reproduce_benchmarks.py)  
+**Benchmark Script:** The historical scratch script is not included in the public checkout. The preserved report and result tables are the available evidence.
 **Evaluation Scope:** Standalone Adaptation Engine vs. End-to-End Assistant Pipeline.
 
 ---

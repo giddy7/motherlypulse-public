@@ -178,7 +178,7 @@ flowchart LR
 | :--- | :--- | :--- |
 | **1. Classified Dataset** | Complete HelpMum dataset with `clinical_urgency` and `urgency_rationale` | [`MotherlyPulse_Data/mamabench_evaluation/helpmum_mamabench_classified.csv`](MotherlyPulse_Data/mamabench_evaluation/helpmum_mamabench_classified.csv) |
 | **2. Human Review File** | Records requiring specialized child safeguarding or clinical review | [`MotherlyPulse_Data/mamabench_evaluation/helpmum_human_review_cases.csv`](MotherlyPulse_Data/mamabench_evaluation/helpmum_human_review_cases.csv) |
-| **3. Final Report** | This authoritative methodology, audit, and statistical summary report | [`MotherlyPulse_Data/06_Reports/HELPMUM_DATASET_CLINICAL_CLASSIFICATION_REPORT.md`](MotherlyPulse_Data/06_Reports/HELPMUM_DATASET_CLINICAL_CLASSIFICATION_REPORT.md) |
+| **3. Final Report** | This authoritative methodology, audit, and statistical summary report | [`HELPMUM_DATASET_CLINICAL_CLASSIFICATION_REPORT.md`](HELPMUM_DATASET_CLINICAL_CLASSIFICATION_REPORT.md) |
 
 ---
 **Status:** Task complete. Classification report complete.

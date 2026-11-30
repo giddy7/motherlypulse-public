@@ -4,7 +4,7 @@
 **Audit Date:** November 4, 2026  
 **Auditor:** Senior AI Evaluation Specialist & Clinical Safety Auditor  
 **Module Audited:** [`motherlypulse_app.template_adapter.ClinicalInvariantValidator`](motherlypulse_app/template_adapter.py#L275-L290, L350-L375)  
-**Test Suite:** [`MotherlyPulse_Data/06_Reports/scratch/audit_medication_safety.py`](MotherlyPulse_Data/06_Reports/scratch/audit_medication_safety.py)
+**Test Suite:** The historical scratch script is not included in the public checkout. The preserved report and current source tests are the available evidence.
 
 ---
 

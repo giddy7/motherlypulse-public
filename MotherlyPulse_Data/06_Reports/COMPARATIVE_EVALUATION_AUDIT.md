@@ -184,7 +184,7 @@ In accordance with the audit protocol, four dedicated artifacts have been produc
 
 1. [`COMPARATIVE_EVALUATION_AUDIT.md`](MotherlyPulse_Data/06_Reports/COMPARATIVE_EVALUATION_AUDIT.md): This comprehensive technical audit report.
 2. [`EVALUATION_METRIC_RECALCULATION.csv`](MotherlyPulse_Data/06_Reports/EVALUATION_METRIC_RECALCULATION.csv): Complete recalculation ledger of all 30 configuration-metric pairs with exact numerators, denominators, and verification statuses.
-3. [`MODEL_EXECUTION_EVIDENCE.md`](MotherlyPulse_Data/06_Reports/MODEL_EXECUTION_EVIDENCE.md): Detailed evidence verifying the absence of live neural weight loading, the presence of behavioral simulation, and prerequisites for live execution.
+3. [`MODEL_EXECUTION_EVIDENCE.md`](evaluation_evidence/MODEL_EXECUTION_EVIDENCE.md): Detailed evidence verifying the absence of live neural weight loading, the presence of behavioral simulation, and prerequisites for live execution.
 4. [`HYBRID_ERROR_ANALYSIS.csv`](MotherlyPulse_Data/06_Reports/HYBRID_ERROR_ANALYSIS.csv): Granular ledger of all 28 Hybrid failure points (8 MotherlyPulse test discrepancies and 13 collapsed MamaBench counterfactual pairs).
 
 ---

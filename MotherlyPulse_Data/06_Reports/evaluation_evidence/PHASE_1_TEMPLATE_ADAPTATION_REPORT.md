@@ -265,7 +265,7 @@ In accordance with strict clinical governance, the pre-approved phrases and rule
 | [`motherlypulse_app/assistant.py`](motherlypulse_app/assistant.py) | **MODIFIED** | Integrated `TemplateAdaptationEngine` with `enable_adaptation=True` toggle and emergency bypass handling. |
 | [`motherlypulse_app/__init__.py`](motherlypulse_app/__init__.py) | **MODIFIED** | Exported `TemplateAdaptationEngine`. |
 | [`motherlypulse_app/tests/test_template_adaptation.py`](motherlypulse_app/tests/test_template_adaptation.py) | **CREATED** | Automated test suite (11/11 tests pass). |
-| [`MotherlyPulse_Data/06_Reports/PHASE_1_TEMPLATE_ADAPTATION_REPORT.md`](MotherlyPulse_Data/06_Reports/PHASE_1_TEMPLATE_ADAPTATION_REPORT.md) | **CREATED** | This authoritative implementation and benchmark report. |
+| [`PHASE_1_TEMPLATE_ADAPTATION_REPORT.md`](PHASE_1_TEMPLATE_ADAPTATION_REPORT.md) | **CREATED** | This authoritative implementation and benchmark report. |
 
 ---
 
