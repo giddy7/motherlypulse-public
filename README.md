@@ -102,6 +102,36 @@ The standalone maternal risk-prediction module uses 30,000 synthetic ANC records
 | Maternal risk prediction in Telegram | Standalone only | `maternal_risk_prediction/` |
 | Native-speaker and clinical validation | Not complete | `docs/DATASET_DOCUMENTATION.md` |
 
+## Demonstration
+
+The following user-provided Telegram screenshots demonstrate implemented interface flows. They are presentation evidence only and do not constitute clinical validation, safety certification, or proof that the live bot is continuously available.
+
+### Onboarding and language selection
+
+![MotherlyPulse onboarding](docs/assets/screenshots/motherlypulse-onboarding.jpeg)
+
+The screenshot shows the onboarding language choice and the available English, Yoruba, and Nigerian Pidgin options.
+
+### Facility discovery
+
+![MotherlyPulse facility discovery](docs/assets/screenshots/motherlypulse-facility-discovery.jpeg)
+
+The screenshot shows the facility discovery workflow returning health-facility information for an Ondo State location.
+
+### Reminders
+
+![MotherlyPulse reminders](docs/assets/screenshots/motherlypulse-reminders.jpeg)
+
+The screenshot shows the reminder interaction used for maternal and infant-care scheduling.
+
+### Main menu and language interface
+
+![MotherlyPulse language selection](docs/assets/screenshots/motherlypulse-language-selection.jpeg)
+
+![MotherlyPulse main menu](docs/assets/screenshots/motherlypulse-main-menu.jpeg)
+
+These screenshots show the Telegram menu and language-selection interfaces. The screenshots are retained as supplied evidence and may include a demonstration account name.
+
 ## Safety, Privacy and Limitations
 
 MotherlyPulse provides information and support, not diagnosis, prescribing, emergency dispatch, or a substitute for professional care. A detected emergency causes the application to display escalation guidance; it does not place a 112 call or notify a hospital on the user's behalf. Automated rules can miss symptoms, misclassify language, or fail on wording outside their coverage.
@@ -137,7 +167,7 @@ The full evaluation-adapter test also requires the declared `psutil` dependency 
 
 ## Future Work
 
-Priorities are to complete native-speaker and clinical review, extend numeric safety checks, improve observability and restore drills for deployments, benchmark concurrent inference under realistic load, and add genuine application screenshots and a reproducible demonstration walkthrough. See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
+Priorities are to complete native-speaker and clinical review, extend numeric safety checks, improve observability and restore drills for deployments, benchmark concurrent inference under realistic load, and add a reproducible demonstration walkthrough. See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
 
 ## Contributors and Licensing
 

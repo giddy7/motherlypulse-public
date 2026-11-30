@@ -1,15 +1,17 @@
 # Demonstration Evidence
 
-The public repository currently contains source code, notebooks, test fixtures, and diagrams, but no verified application screenshots. Screenshots should be added only from a controlled run of the implemented Telegram or local API flows.
+The repository includes user-provided Telegram screenshots showing implemented interface flows. They are demonstration evidence only. They do not establish clinical validity, safety certification, or continuous live-bot availability.
 
-The planned demonstration should cover:
+The current evidence covers:
 
-| Flow | Evidence to capture |
+| Flow | Evidence in this repository |
 | --- | --- |
-| Onboarding | Language choice, consent, and profile setup |
-| Health interaction | A routine or priority question and its response path |
-| Facility discovery | Town or location lookup and scope notice |
-| Reminders | Appointment, medication, or vaccination scheduling |
-| Emergency guidance | Deterministic escalation response showing that the app instructs the user to seek care and call 112 |
+| Onboarding | [Onboarding screenshot](assets/screenshots/motherlypulse-onboarding.jpeg) |
+| Language selection | [Language-selection screenshot](assets/screenshots/motherlypulse-language-selection.jpeg) |
+| Facility discovery | [Facility-discovery screenshot](assets/screenshots/motherlypulse-facility-discovery.jpeg) |
+| Reminders | [Reminder screenshot](assets/screenshots/motherlypulse-reminders.jpeg) |
+| Main menu | [Main-menu screenshot](assets/screenshots/motherlypulse-main-menu.jpeg) |
 
-Each image should include a short caption, the tested interface or endpoint, and a note that the demonstration is not clinical validation. No user identifiers, bot tokens, GPS coordinates, or private infrastructure details should appear.
+The screenshots should be read together with the source code and test suite. They do not verify every workflow, emergency behavior, or backend state.
+
+The screenshots were supplied for the public project presentation. Repository maintainers should avoid adding bot tokens, private infrastructure details, patient information, or precise user location data in future evidence. A demonstration account name may remain visible where it is part of the supplied screenshot.
