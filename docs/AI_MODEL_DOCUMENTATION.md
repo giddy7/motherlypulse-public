@@ -2,7 +2,9 @@
 
 ## Scope
 
-Chewie 1.2 is an offline QLoRA experiment based on `google/gemma-2-2b-it`. It is an optional language-generation component, not the emergency router and not a clinically approved model.
+Chewie 1.2 was downloaded from Hugging Face as [`electricsheepafrica/chewie-1.2`](https://huggingface.co/electricsheepafrica/chewie-1.2) and evaluated as an offline QLoRA experiment based on `google/gemma-2-2b-it`. It is an optional language-generation component, not the emergency router and not a clinically approved model.
+
+`HelpMumHQ/MamaBot-Llama` was considered as an alternative model. The project did not obtain the required access or licensing clearance, so MamaBot-Llama was not used for the reported baseline, fine-tuning, evaluation, or production runtime. It remains outside the completed evidence set.
 
 ## Evidence-backed Configuration
 
