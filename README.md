@@ -141,4 +141,16 @@ Priorities are to complete native-speaker and clinical review, extend numeric sa
 
 ## Contributors and Licensing
 
-MotherlyPulse was prepared for the Africa AI Upskilling Program, Jade Group. The repository is distributed under the MIT License. The MIT License applies to this repository's original code and documentation only. The Gemma base model, QLoRA adapter, external datasets, and third-party reference materials remain subject to their own terms. See [LICENSE](LICENSE) and [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md).
+### Capstone Project Attribution
+
+**Capstone Project Report:** MotherlyPulse Bot
+**Institution and group:** Federal University of Technology Akure, JADE Group
+**Programme:** Africa AI Upskilling Program
+
+| JADE Group member | Contribution or designation |
+| --- | --- |
+| Prof. (Mrs) F. M. Dahunsi | AI Champion |
+| Engr. Adeshoba | JADE Group member |
+| Mr Goodness Ajayi | JADE Group member |
+
+The repository is distributed under the MIT License. The MIT License applies to this repository's original code and documentation only. The Gemma base model, QLoRA adapter, external datasets, and third-party reference materials remain subject to their own terms. See [LICENSE](LICENSE) and [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md).

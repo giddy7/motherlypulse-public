@@ -6,4 +6,16 @@ The application combines deterministic triage, curated health passages, optional
 
 The current repository contains implemented application code, offline model experiments, deployment templates, datasets, and verification records. It does not contain evidence of clinical approval, completed native-speaker validation, or a production WhatsApp integration.
 
+## Capstone Context
+
+This repository presents the capstone project report for **MotherlyPulse Bot**, prepared by the **Federal University of Technology Akure, JADE Group**, for the **Africa AI Upskilling Program**.
+
+The JADE Group members are:
+
+| Member | Designation |
+| --- | --- |
+| Prof. (Mrs) F. M. Dahunsi | AI Champion |
+| Engr. Adeshoba | JADE Group member |
+| Mr Goodness Ajayi | JADE Group member |
+
 For installation and the public project summary, see the root [README](../README.md). For known gaps, see [FUTURE_WORK.md](FUTURE_WORK.md).
