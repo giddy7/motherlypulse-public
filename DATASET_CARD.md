@@ -37,7 +37,7 @@ Clinical content was assembled from the source register, which identifies WHO, N
 
 - Automated checks cover file structure, split integrity, required fields, and selected safety invariants.
 - The model benchmark is an offline automated evaluation using the checked-in CSV outputs.
-- Blinded rating sheets are preserved for review, but native-speaker and independent clinical sign-off are not complete evidence of validation in this repository.
+- Blinded rating sheets are preserved for review. Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team, but independent clinical sign-off remains outstanding.
 - Yoruba performance is a known limitation in the Chewie 1.2 experiment.
 
 ## Related Documentation

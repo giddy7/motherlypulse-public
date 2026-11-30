@@ -2,7 +2,7 @@
 
 The highest-priority work is safety and evidence completion:
 
-- Complete independent clinical review and native-speaker review for Yoruba and Nigerian Pidgin.
+- Complete independent clinical review of the application, reference content, safety controls, and model evaluation evidence.
 - Expand numeric and contradiction checks beyond the currently covered clinical patterns.
 - Re-run the model benchmark after any safety remediation and preserve raw outputs and checksums.
 - Add monitoring for repeated fallbacks, timeouts, polling conflicts, and failed reminder deliveries.

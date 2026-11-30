@@ -21,6 +21,6 @@ The underlying corpus contains 200 unique scenarios expanded into 600 language r
 
 ## Interpretation
 
-The model-only benchmark exposes weaknesses in Yoruba and emergency escalation. The application is designed to run deterministic triage before model generation, but that architecture does not convert the model benchmark into clinical validation. Native-speaker review, independent clinical review, and broader external validation remain incomplete.
+The model-only benchmark exposes weaknesses in Yoruba and emergency escalation. The application is designed to run deterministic triage before model generation, but that architecture does not convert the model benchmark into clinical validation. Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team. Independent clinical review and broader external validation remain incomplete.
 
 See [models/MODEL_CARD_CHEWIE_1_2.md](models/MODEL_CARD_CHEWIE_1_2.md), [docs/AI_MODEL_DOCUMENTATION.md](docs/AI_MODEL_DOCUMENTATION.md), and [the fresh experiment report](experiments/chewie_1_2_fresh_experiment/FRESH_CHEWIE_1_2_EXPERIMENT_REPORT.md).

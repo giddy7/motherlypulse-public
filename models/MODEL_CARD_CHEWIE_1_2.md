@@ -48,7 +48,7 @@ The emergency escalation denominator is the 42 emergency items, not all 135 benc
 
 Yoruba clinical safety fell from 75.56% to 68.89% in this run. Emergency escalation also fell slightly from 66.67% to 64.29% on the model-only emergency subset. Prefix compliance was not perfect, especially on the fixed prompts, and the benchmark is too small to establish generalization.
 
-The results are offline model evaluation, not clinical validation, native-speaker approval, or evidence of safe use with unconstrained users. The production-safe design therefore keeps deterministic triage, invariant checks, retrieval grounding, and fallback responses outside the model.
+The results are offline model evaluation, not clinical validation or evidence of safe use with unconstrained users. Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team, but that review does not convert benchmark results into clinical validation. The production-safe design therefore keeps deterministic triage, invariant checks, retrieval grounding, and fallback responses outside the model.
 
 ## Reproducibility Evidence
 

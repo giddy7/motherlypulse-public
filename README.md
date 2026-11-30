@@ -100,7 +100,8 @@ The standalone maternal risk-prediction module uses 30,000 synthetic ANC records
 | VPS deployment | Templates and historical deployment evidence | `deployment/`, `docs/DEPLOYMENT.md` |
 | WhatsApp integration | Scaffold only | `whatsapp_adapter.py` |
 | Maternal risk prediction in Telegram | Standalone only | `maternal_risk_prediction/` |
-| Native-speaker and clinical validation | Not complete | `docs/DATASET_DOCUMENTATION.md` |
+| Yoruba and Nigerian Pidgin native-speaker review | Completed by the project team; evidence should be read with the review records | `docs/DATASET_DOCUMENTATION.md` |
+| Independent clinical review | Outstanding | `docs/SAFETY_AND_VALIDATION.md` |
 
 ## Demonstration
 
@@ -167,7 +168,7 @@ The full evaluation-adapter test also requires the declared `psutil` dependency 
 
 ## Future Work
 
-Priorities are to complete native-speaker and clinical review, extend numeric safety checks, improve observability and restore drills for deployments, benchmark concurrent inference under realistic load, and add a reproducible demonstration walkthrough. See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
+Priorities are to complete independent clinical review, extend numeric safety checks, improve observability and restore drills for deployments, benchmark concurrent inference under realistic load, and add a reproducible demonstration walkthrough. Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team. See [docs/FUTURE_WORK.md](docs/FUTURE_WORK.md).
 
 ## Contributors and Licensing
 

@@ -16,7 +16,7 @@ The main conversational corpus contains 200 unique scenario IDs and 600 language
 
 ## Sources and Review
 
-The source register identifies WHO, Nigerian Federal Ministry of Health, UNICEF, NPHCDA, and Ondo State references. Automated integrity checks verify required fields, split disjointness, fixed-prompt separation, and selected safety properties. Blinded rating sheets support a future review process, but the repository does not establish completed independent clinical validation or completed native-speaker sign-off.
+The source register identifies WHO, Nigerian Federal Ministry of Health, UNICEF, NPHCDA, and Ondo State references. Automated integrity checks verify required fields, split disjointness, fixed-prompt separation, and selected safety properties. Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team. The repository does not establish completed independent clinical validation.
 
 ## Synthetic Risk Dataset
 

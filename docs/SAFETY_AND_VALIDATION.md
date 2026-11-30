@@ -23,7 +23,7 @@ No credentials or patient records should be committed. Operators remain responsi
 
 - Source-level unit and integration tests exist for core workflows and safety behavior.
 - The Chewie experiment is an offline benchmark, not clinical validation.
-- Native-speaker and independent clinical review remain incomplete in the public evidence.
+- Yoruba and Nigerian Pidgin native-speaker review has been completed by the project team. Independent clinical review remains outstanding in the public evidence.
 - The standalone risk model uses synthetic data and is not clinically validated.
 
 Supporting evidence is preserved in `motherlypulse_app/tests/`, `MotherlyPulse_Data/06_Reports/`, and the Chewie experiment directory.
