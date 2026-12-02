@@ -8,6 +8,8 @@ The project is designed as a safety-scaffolded support tool. It is not a diagnos
 
 MotherlyPulse combines deterministic safety rules, curated clinical passages, optional language-model assistance, local facility data, and SQLite-backed user workflows. The default configuration is deterministic-only so the application can run without an AI service. Optional model backends are bounded by validation and deterministic fallback paths.
 
+The complete capstone report is available in [docs/CAPSTONE_PROJECT_REPORT.md](docs/CAPSTONE_PROJECT_REPORT.md).
+
 ## Problem Statement
 
 Pregnant women and infant caregivers may face delayed recognition of danger signs, language barriers, missed appointments, uncertain access to nearby facilities, and unsafe health information. These problems are especially important when advice is delivered through a general-purpose conversational system without local context or explicit safety controls.
@@ -181,7 +183,7 @@ Priorities are to complete independent clinical review, extend numeric safety ch
 | JADE Group member | Contribution or designation |
 | --- | --- |
 | Prof. (Mrs) F. M. Dahunsi | AI Champion |
-| Engr. Adeshoba | JADE Group member |
+| Engr. Olayiwola Adesoba | JADE Group member |
 | Mr Goodness Ajayi | JADE Group member |
 
 The repository is distributed under the MIT License. The MIT License applies to this repository's original code and documentation only. The Gemma base model, QLoRA adapter, external datasets, and third-party reference materials remain subject to their own terms. See [LICENSE](LICENSE) and [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md).

@@ -2,6 +2,7 @@
 
 ## Canonical Public Documents
 
+- [Complete Capstone Project Report](CAPSTONE_PROJECT_REPORT.md): full report narrative, team details, datasets, sources, architecture, evaluation, safety, and implementation status.
 - [Project Overview](PROJECT_OVERVIEW.md): purpose, users, scope, and status.
 - [System Architecture](SYSTEM_ARCHITECTURE.md): runtime flow and component boundaries.
 - [Technical Documentation](TECHNICAL_DOCUMENTATION.md): entry points, configuration, persistence, testing, and licensing.
@@ -10,7 +11,7 @@
 - [Safety and Validation](SAFETY_AND_VALIDATION.md): safety boundary, privacy, and validation limits.
 - [Deployment](DEPLOYMENT.md): public templates and operator responsibilities.
 - [Future Work](FUTURE_WORK.md): unresolved evidence, engineering, and presentation tasks.
-- [Demonstration Evidence](DEMONSTRATION.md): screenshot requirements and current absence of verified images.
+- [Demonstration Evidence](DEMONSTRATION.md): screenshots of selected Telegram interface flows and their limitations.
 
 ## Evidence Areas
 
