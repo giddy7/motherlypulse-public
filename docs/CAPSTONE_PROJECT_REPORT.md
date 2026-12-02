@@ -1,6 +1,6 @@
 # MotherlyPulse Bot Capstone Project Report
 
-**Federal University of Technology Akure, JADE Group**  
+**Federal University of Technology Akure, JADE Group**
 **Africa AI Upskilling Program**
 
 ## Team
