@@ -2,7 +2,7 @@
 
 ## Canonical Public Documents
 
-- [Complete Capstone Project Report](CAPSTONE_PROJECT_REPORT.md): full report narrative, team details, datasets, sources, architecture, evaluation, safety, and implementation status.
+- [Complete Capstone Submission](../capstone_report/): full report, submission links, team details, and project context.
 - [Project Overview](PROJECT_OVERVIEW.md): purpose, users, scope, and status.
 - [System Architecture](SYSTEM_ARCHITECTURE.md): runtime flow and component boundaries.
 - [Technical Documentation](TECHNICAL_DOCUMENTATION.md): entry points, configuration, persistence, testing, and licensing.

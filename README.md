@@ -8,7 +8,7 @@ The project is designed as a safety-scaffolded support tool. It is not a diagnos
 
 MotherlyPulse combines deterministic safety rules, curated clinical passages, optional language-model assistance, local facility data, and SQLite-backed user workflows. The default configuration is deterministic-only so the application can run without an AI service. Optional model backends are bounded by validation and deterministic fallback paths.
 
-The complete capstone report is available in [docs/CAPSTONE_PROJECT_REPORT.md](docs/CAPSTONE_PROJECT_REPORT.md).
+The complete capstone submission is available in the [`capstone_report/`](capstone_report/) directory, including the [full report](capstone_report/CAPSTONE_PROJECT_REPORT.md), [live Telegram bot](https://t.me/MotherlyPulse_bot), and [Google Drive model folder](https://drive.google.com/drive/folders/1UanyBJd-ILuFjrQpQvuKEBzZ6NzfyvrW?usp=drive_link).
 
 ## Problem Statement
 

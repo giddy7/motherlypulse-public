@@ -18,4 +18,4 @@ The JADE Group members are:
 | Engr. Olayiwola Adesoba | JADE Group member |
 | Mr Goodness Ajayi | JADE Group member |
 
-For the complete capstone report, see [CAPSTONE_PROJECT_REPORT.md](CAPSTONE_PROJECT_REPORT.md). For installation and the public project summary, see the root [README](../README.md). For known gaps, see [FUTURE_WORK.md](FUTURE_WORK.md).
+For the complete capstone submission, see [../capstone_report/](../capstone_report/) and the [full report](../capstone_report/CAPSTONE_PROJECT_REPORT.md). For installation and the public project summary, see the root [README](../README.md). For known gaps, see [FUTURE_WORK.md](FUTURE_WORK.md).
